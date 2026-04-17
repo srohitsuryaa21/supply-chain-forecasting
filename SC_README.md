@@ -214,7 +214,3 @@ pip install -r requirements.txt
 
 **Rohit Suryaa Saravanan**  
 MSc Data Science — Hochschule Fulda, Germany
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://linkedin.com/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-Profile-20BEFF?logo=kaggle)](https://www.kaggle.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?logo=github)](https://github.com/)
