@@ -1,5 +1,7 @@
 # Weekly demand at Olist
 
+**[Try the live demo](https://srohitsuryaa21.github.io/supply-chain-forecasting/)**
+
 In the week of 30 July, customers placed 2,048 orders. Three weeks later, they placed 1,059. The best forecast in this experiment still overshot that last week by **429 orders**.
 
 [Open the notebook](notebooks/supply_chain_forecasting.ipynb) · [Dashboard source](dashboard/app.py) · [Interactive case study](https://rohitsuryaa.com/work/supply-chain-intelligence/)
